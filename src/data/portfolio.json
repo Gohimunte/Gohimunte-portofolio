@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Batuhoda Beach",
+    "description": "Website modern untuk mendukun bisnis wisata batuhoda",
+    "image": "batuhoda.png",
+    "category": "website",
+    "link": "https://batuhoda.com/"
+  },
+  {
+    "id": 2,
+    "title": "PT Empat Teknologi Indonesia",
+    "description": "Website company profile PT Empat Teknologi Indonesia",
+    "image": "eti.png",
+    "category": "website",
+    "link": "https://pteti.com/"
+  },
+  {
+    "id": 3,
+    "title": "Python for DeepLearning",
+    "description": "Analisis Sentiment ulasan aplikasi PLN Mobile (2020) menggunakan IndoBert dan TextBlob Labeling bahasa",
+    "image": "python_picture.png",
+    "category": "machine learning",
+    "link": "https://colab.research.google.com/drive/1qDdyjiDusehSt6zEse9Xi2BSnBiwDvzf?usp=sharing"
+  },
+  {
+    "id": 3,
+    "title": "Desain for website E-Tracking",
+    "description": "E-tracking is a website for PT. Ekawira Lamgogo Nusantara to track its company's tasklist.",
+    "image": "e-tracking.png",
+    "category": "design",
+    "link": ""
+  }
+]
