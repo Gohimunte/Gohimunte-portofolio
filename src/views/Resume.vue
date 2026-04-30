@@ -94,7 +94,7 @@ const experiences = [
             <!-- CTA DOWNLOAD OPSIONAL DI BAWAH PENGALAMAN -->
             <div class="footer-cta">
               <p>Interested in my full background?</p>
-              <a :href="cvLink" download="CV SAHAT GOHI TUA.pdf" class="text-link">Get the full PDF Resume →</a>
+              <a :href="cvLink" download class="text-link">Get the full PDF Resume →</a>
             </div>
           </div>
 
